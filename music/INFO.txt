@@ -1,0 +1,14 @@
+This folder contains 4 out tracks from the Above the Clouds album by Purrple Cat, licensed under a Creative Commons Attribution-ShareAlike 3.0 Unported License (CC BY-SA 3.0).
+
+The following tracks are included:
+
+- Flying
+- Windy
+- Balloon
+- Fluffy
+
+References:
+- Purrple Cat: https://purrplecat.com/
+- Above the Clouds: https://purrplecat.bandcamp.com/album/above-the-clouds
+- CC BY-SA 3.0 license: https://creativecommons.org/licenses/by-sa/3.0/
+

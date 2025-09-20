@@ -1,0 +1,26 @@
+Purple Base, a game by Valentino Giudice:
+
+Available under the MIT license.
+
+
+Music by Purrple Cat, from the Above the Clouds album:
+https://purrplecat.bandcamp.com/album/above-the-clouds
+Available under the CC BY-SA 3.0 license. Featured tracks:
+
+- Flying
+- Windy
+- Balloon
+- Fluffy
+
+
+This game uses the pyglet library:
+https://pyglet.org/
+Available under the 3-Clause BSD License.
+
+Interface Sounds by Kenney:
+https://www.kenney.nl/
+Available under the CC0 public domain dedication.
+
+Bore Blasters 16 by Not Jam:
+https://not-jam.itch.io/bore-blasters-16
+Available under the CC0 public domain dedication.
